@@ -1,4 +1,4 @@
-# Search for things from the critically acclaimed MMORPG
+# Search for things from the critically acclaimed MMORPG `xiv`
 * To search, use `^xiv search (item name)` and `^xiv (type) (id)` for specific data
 * Use the emoji reactions to switch pages
 

@@ -1,1 +1,1 @@
-Welcome to the Robonokah wiki!
+Look at the features on the sidebar

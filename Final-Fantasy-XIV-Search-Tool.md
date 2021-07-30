@@ -1,8 +1,8 @@
 # Search for things from the critically acclaimed MMORPG `xiv`
 * To search, use `^xiv search (item name)` and `^xiv (type) (id)` for specific data
-* Use the emoji reactions to switch pages
+* Use emoji reactions to switch pages
 
-* Data taken from Garland Tools
+* Data provided by Garland Tools and XIVAPI
 
 # Features include...
 ### Item search, with filters and page selection `search`
@@ -10,12 +10,17 @@
 
 * ![](https://i.imgur.com/8w626FL.png)
 
+### Profiles `profile`
+* You can also view job levels, FC info and Eureka and Bozja levels
+* `[mb:ServerName]` to specify what market board server to use
+
+* ![](https://i.imgur.com/fVMvLaG.png)
+
 ### Items `item`
 * Item stats, crafting recipes, effects
 
-* ![](https://i.imgur.com/Xxrpumt.png)
-* ![](https://i.imgur.com/ccjT27x.png)
 * ![](https://i.imgur.com/UXbbznN.png)
+* ![](https://i.imgur.com/ccjT27x.png)
 
 ### Instance search, with treasure and boss loot `instance`
 * Instance information including treasure coffer loot and boss loot

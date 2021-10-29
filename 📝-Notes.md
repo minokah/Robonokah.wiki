@@ -2,7 +2,7 @@
 * Create, edit, and save notes. Look at other people's notes on the server. Notes notes notes.
 * More customization coming soon
 
-## Usage
+## ✋ Usage
 ### 💭 Creation and Deletion
 * Create a new note `/note new`
 * Delete a saved note `/note delete`
